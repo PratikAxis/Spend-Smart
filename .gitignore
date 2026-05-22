@@ -1,0 +1,42 @@
+# Python virtual environment
+spendsmart-ai/backend/venv/
+venv/
+.venv/
+env/
+
+# Environment files
+spendsmart-ai/backend/.env
+.env
+.env.*
+!.env.example
+
+# Node files and local node binaries
+node_modules/
+spendsmart-ai/node_bin/
+dist/
+
+# SQLite databases
+*.db
+*.sqlite3
+
+# Python cache & build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+manifest

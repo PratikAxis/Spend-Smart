@@ -1,0 +1,471 @@
+id,amount,type,category,date,notes,is_anomaly
+1,12775,income,Allowance,2025-05-27,Monthly pocket money from parents,False
+2,2775,income,Stipend,2025-06-11,Freelance web design payment,False
+3,4544,expense,Rent/Hostel,2025-05-29,Hostel room rent,False
+4,192,expense,Food,2025-05-29,Chai and Maggi,False
+5,219,expense,Food,2025-05-29,Dinner with roommates,False
+6,257,expense,Food,2025-05-30,Canteen lunch,False
+7,207,expense,Food,2025-05-30,Canteen lunch,False
+8,3000,expense,Rent/Hostel,2025-05-30,General expense,False
+9,252,expense,Food,2025-05-31,Canteen lunch,False
+10,730,expense,Entertainment,2025-05-31,Concert ticket,False
+11,192,expense,Food,2025-06-01,Zomato order,False
+12,3000,expense,Rent/Hostel,2025-06-04,General expense,False
+13,127,expense,Travel,2025-06-05,Bus ticket,False
+14,190,expense,Food,2025-06-05,Zomato order,False
+15,108,expense,Travel,2025-06-06,Auto rickshaw fare,False
+16,178,expense,Food,2025-06-06,Hostel mess fee,False
+17,314,expense,Entertainment,2025-06-07,Gaming zone,False
+18,322,expense,Food,2025-06-08,Groceries,False
+19,117,expense,Food,2025-06-10,Hostel mess fee,False
+20,312,expense,Food,2025-06-11,Chai and Maggi,False
+21,307,expense,Food,2025-06-12,Groceries,False
+22,102,expense,Food,2025-06-13,Hostel mess fee,False
+23,8007,expense,Rent/Hostel,2025-06-14,General expense,False
+24,410,expense,Entertainment,2025-06-15,Netflix subscription,False
+25,223,expense,Food,2025-06-16,Zomato order,False
+26,248,expense,Food,2025-06-17,Chai and Maggi,False
+27,283,expense,Entertainment,2025-06-17,Netflix subscription,False
+28,341,expense,Food,2025-06-17,Dinner with roommates,False
+29,620,expense,Travel,2025-06-18,UNUSUAL: Train ticket to hometown (Big spend),True
+30,814,expense,Shopping,2025-06-19,Earphones,False
+31,297,expense,Food,2025-06-19,Zomato order,False
+32,258,expense,Food,2025-06-20,Zomato order,False
+33,204,expense,Travel,2025-06-21,Bus ticket,False
+34,251,expense,Food,2025-06-23,Zomato order,False
+35,622,expense,Academics,2025-06-23,Exam registration,False
+36,336,expense,Entertainment,2025-06-24,Gaming zone,False
+37,223,expense,Food,2025-06-25,Hostel mess fee,False
+38,1618,expense,Shopping,2025-06-25,New t-shirt,False
+39,196,expense,Food,2025-06-25,Dinner with roommates,False
+40,13431,income,Allowance,2025-06-26,Monthly pocket money from parents,False
+41,2659,income,Stipend,2025-07-11,Freelance web design payment,False
+42,4654,expense,Rent/Hostel,2025-06-28,Hostel room rent,False
+43,755,expense,Academics,2025-06-27,Semester textbook,False
+44,4652,expense,Rent/Hostel,2025-06-27,General expense,False
+45,99,expense,Travel,2025-06-28,Metro recharge,False
+46,93,expense,Travel,2025-06-29,Train ticket to hometown,False
+47,188,expense,Food,2025-06-30,Groceries,False
+48,550,expense,Academics,2025-07-01,Notebooks and pens,False
+49,608,expense,Entertainment,2025-07-02,Weekend party,False
+50,289,expense,Food,2025-07-03,Groceries,False
+51,209,expense,Food,2025-07-04,Chai and Maggi,False
+52,1092,expense,Entertainment,2025-07-08,Concert ticket,False
+53,181,expense,Food,2025-07-09,Hostel mess fee,False
+54,165,expense,Food,2025-07-09,Dinner with roommates,False
+55,279,expense,Food,2025-07-09,Canteen lunch,False
+56,335,expense,Food,2025-07-10,Canteen lunch,False
+57,176,expense,Food,2025-07-11,Zomato order,False
+58,472,expense,Entertainment,2025-07-12,Gaming zone,False
+59,262,expense,Food,2025-07-13,Chai and Maggi,False
+60,321,expense,Food,2025-07-13,Hostel mess fee,False
+61,498,expense,Entertainment,2025-07-14,Weekend party,False
+62,153,expense,Travel,2025-07-15,Uber ride,False
+63,298,expense,Entertainment,2025-07-15,Cafe hanging,False
+64,227,expense,Food,2025-07-16,Hostel mess fee,False
+65,95,expense,Travel,2025-07-18,Metro recharge,False
+66,515,expense,Entertainment,2025-07-19,Gaming zone,False
+67,208,expense,Food,2025-07-20,Hostel mess fee,False
+68,244,expense,Travel,2025-07-21,Bus ticket,False
+69,275,expense,Food,2025-07-21,Groceries,False
+70,532,expense,Academics,2025-07-22,Exam registration,False
+71,624,expense,Entertainment,2025-07-22,Concert ticket,False
+72,114,expense,Travel,2025-07-23,Auto rickshaw fare,False
+73,155,expense,Food,2025-07-24,Dinner with roommates,False
+74,117,expense,Food,2025-07-25,Zomato order,False
+75,1682,expense,Shopping,2025-07-26,Sneakers,False
+76,15212,income,Allowance,2025-07-26,Monthly pocket money from parents,False
+77,4978,expense,Rent/Hostel,2025-07-28,Hostel room rent,False
+78,755,expense,Shopping,2025-07-27,Deodorant,False
+79,290,expense,Travel,2025-07-29,Metro recharge,False
+80,71,expense,Travel,2025-07-29,Bus ticket,False
+81,831,expense,Shopping,2025-07-30,Deodorant,False
+82,232,expense,Food,2025-07-31,Dinner with roommates,False
+83,189,expense,Food,2025-08-01,Zomato order,False
+84,282,expense,Food,2025-08-02,Dinner with roommates,False
+85,468,expense,Entertainment,2025-08-03,Netflix subscription,False
+86,255,expense,Food,2025-08-04,Dinner with roommates,False
+87,138,expense,Travel,2025-08-06,Bus ticket,False
+88,873,expense,Entertainment,2025-08-07,Cafe hanging,False
+89,595,expense,Entertainment,2025-08-08,Gaming zone,False
+90,238,expense,Food,2025-08-08,Hostel mess fee,False
+91,204,expense,Food,2025-08-10,Hostel mess fee,False
+92,1019,expense,Academics,2025-08-10,Online course fee,False
+93,1336,expense,Shopping,2025-08-11,New t-shirt,False
+94,242,expense,Entertainment,2025-08-11,Weekend party,False
+95,364,expense,Academics,2025-08-12,Exam registration,False
+96,180,expense,Travel,2025-08-13,Metro recharge,False
+97,411,expense,Entertainment,2025-08-14,Weekend party,False
+98,323,expense,Entertainment,2025-08-14,Netflix subscription,False
+99,1108,expense,Academics,2025-08-15,Photocopying notes,False
+100,122,expense,Food,2025-08-17,Hostel mess fee,False
+101,405,expense,Food,2025-08-17,Dinner with roommates,False
+102,1508,expense,Shopping,2025-08-18,Sneakers,False
+103,146,expense,Food,2025-08-19,Chai and Maggi,False
+104,6057,expense,Rent/Hostel,2025-08-19,General expense,False
+105,186,expense,Food,2025-08-19,Hostel mess fee,False
+106,459,expense,Entertainment,2025-08-21,Cafe hanging,False
+107,161,expense,Travel,2025-08-21,Uber ride,False
+108,424,expense,Entertainment,2025-08-22,Cafe hanging,False
+109,272,expense,Food,2025-08-23,Hostel mess fee,False
+110,144,expense,Travel,2025-08-24,Bus ticket,False
+111,553,expense,Entertainment,2025-08-24,Cafe hanging,False
+112,560,expense,Academics,2025-08-24,Photocopying notes,False
+113,13898,expense,Shopping,2025-08-25,UNUSUAL: New t-shirt (Big spend),True
+114,548,expense,Shopping,2025-08-25,Earphones,False
+115,16805,income,Allowance,2025-08-25,Monthly pocket money from parents,False
+116,4703,expense,Rent/Hostel,2025-08-27,Hostel room rent,False
+117,218,expense,Food,2025-08-26,Dinner with roommates,False
+118,479,expense,Entertainment,2025-08-26,Movie ticket,False
+119,96,expense,Food,2025-08-27,Dinner with roommates,False
+120,250,expense,Food,2025-08-28,Zomato order,False
+121,285,expense,Entertainment,2025-08-29,Movie ticket,False
+122,1004,expense,Academics,2025-08-30,Exam registration,False
+123,207,expense,Food,2025-08-30,Chai and Maggi,False
+124,280,expense,Food,2025-08-30,Canteen lunch,False
+125,1143,expense,Academics,2025-08-31,Online course fee,False
+126,670,expense,Academics,2025-09-01,Photocopying notes,False
+127,667,expense,Shopping,2025-09-01,Deodorant,False
+128,321,expense,Food,2025-09-02,Canteen lunch,False
+129,376,expense,Entertainment,2025-09-03,Netflix subscription,False
+130,2377,expense,Shopping,2025-09-04,Deodorant,False
+131,317,expense,Food,2025-09-04,Groceries,False
+132,687,expense,Shopping,2025-09-05,New t-shirt,False
+133,134,expense,Food,2025-09-07,Hostel mess fee,False
+134,227,expense,Food,2025-09-08,Zomato order,False
+135,232,expense,Food,2025-09-09,Zomato order,False
+136,224,expense,Travel,2025-09-09,Metro recharge,False
+137,435,expense,Food,2025-09-10,Dinner with roommates,False
+138,267,expense,Travel,2025-09-10,Bus ticket,False
+139,151,expense,Food,2025-09-11,Zomato order,False
+140,678,expense,Academics,2025-09-12,Online course fee,False
+141,1094,expense,Academics,2025-09-12,Notebooks and pens,False
+142,191,expense,Food,2025-09-13,Groceries,False
+143,377,expense,Food,2025-09-13,Groceries,False
+144,739,expense,Academics,2025-09-14,Exam registration,False
+145,576,expense,Entertainment,2025-09-14,Concert ticket,False
+146,154,expense,Food,2025-09-14,Canteen lunch,False
+147,215,expense,Food,2025-09-16,Chai and Maggi,False
+148,258,expense,Food,2025-09-17,Dinner with roommates,False
+149,286,expense,Food,2025-09-17,Hostel mess fee,False
+150,165,expense,Travel,2025-09-18,Auto rickshaw fare,False
+151,314,expense,Food,2025-09-20,Dinner with roommates,False
+152,582,expense,Academics,2025-09-20,Exam registration,False
+153,516,expense,Academics,2025-09-21,Semester textbook,False
+154,249,expense,Food,2025-09-22,Hostel mess fee,False
+155,500,expense,Entertainment,2025-09-23,Netflix subscription,False
+156,3000,expense,Rent/Hostel,2025-09-24,General expense,False
+157,16770,income,Allowance,2025-09-24,Monthly pocket money from parents,False
+158,4545,expense,Rent/Hostel,2025-09-26,Hostel room rent,False
+159,5232,expense,Rent/Hostel,2025-09-26,General expense,False
+160,506,expense,Academics,2025-09-27,Photocopying notes,False
+161,160,expense,Travel,2025-09-27,Train ticket to hometown,False
+162,368,expense,Food,2025-09-29,Zomato order,False
+163,258,expense,Food,2025-09-29,Hostel mess fee,False
+164,131,expense,Travel,2025-09-30,Metro recharge,False
+165,192,expense,Food,2025-09-30,Canteen lunch,False
+166,5229,expense,Rent/Hostel,2025-10-03,General expense,False
+167,1396,expense,Academics,2025-10-03,Notebooks and pens,False
+168,1496,expense,Shopping,2025-10-04,Phone case,False
+169,149,expense,Travel,2025-10-05,Auto rickshaw fare,False
+170,199,expense,Travel,2025-10-06,Bus ticket,False
+171,4411,expense,Rent/Hostel,2025-10-06,General expense,False
+172,225,expense,Food,2025-10-06,Canteen lunch,False
+173,1064,expense,Shopping,2025-10-07,New t-shirt,False
+174,6118,expense,Rent/Hostel,2025-10-09,General expense,False
+175,297,expense,Food,2025-10-09,Groceries,False
+176,165,expense,Food,2025-10-10,Chai and Maggi,False
+177,126,expense,Travel,2025-10-11,Train ticket to hometown,False
+178,770,expense,Entertainment,2025-10-12,Movie ticket,False
+179,347,expense,Travel,2025-10-12,Train ticket to hometown,False
+180,197,expense,Travel,2025-10-13,Bus ticket,False
+181,222,expense,Food,2025-10-14,Dinner with roommates,False
+182,170,expense,Food,2025-10-16,Canteen lunch,False
+183,111,expense,Travel,2025-10-17,Auto rickshaw fare,False
+184,256,expense,Food,2025-10-17,Hostel mess fee,False
+185,135,expense,Food,2025-10-18,Hostel mess fee,False
+186,315,expense,Food,2025-10-19,Canteen lunch,False
+187,272,expense,Travel,2025-10-20,Metro recharge,False
+188,1200,expense,Shopping,2025-10-21,Phone case,False
+189,1527,expense,Shopping,2025-10-22,Deodorant,False
+190,1156,expense,Shopping,2025-10-22,New t-shirt,False
+191,134,expense,Food,2025-10-23,Dinner with roommates,False
+192,193,expense,Food,2025-10-24,Groceries,False
+193,17102,income,Allowance,2025-10-24,Monthly pocket money from parents,False
+194,4990,expense,Rent/Hostel,2025-10-26,Hostel room rent,False
+195,1397,expense,Shopping,2025-10-26,Deodorant,False
+196,226,expense,Food,2025-10-26,Zomato order,False
+197,2191,expense,Travel,2025-10-27,UNUSUAL: Metro recharge (Big spend),True
+198,817,expense,Shopping,2025-10-27,New t-shirt,False
+199,192,expense,Food,2025-10-27,Hostel mess fee,False
+200,179,expense,Travel,2025-10-28,Train ticket to hometown,False
+201,110,expense,Travel,2025-10-29,Metro recharge,False
+202,140,expense,Travel,2025-10-30,Auto rickshaw fare,False
+203,393,expense,Food,2025-10-31,Hostel mess fee,False
+204,3000,expense,Rent/Hostel,2025-11-01,General expense,False
+205,1125,expense,Shopping,2025-11-02,Phone case,False
+206,259,expense,Food,2025-11-03,Zomato order,False
+207,257,expense,Food,2025-11-04,Canteen lunch,False
+208,296,expense,Food,2025-11-05,Groceries,False
+209,295,expense,Travel,2025-11-07,Auto rickshaw fare,False
+210,153,expense,Travel,2025-11-07,Bus ticket,False
+211,141,expense,Food,2025-11-09,Dinner with roommates,False
+212,257,expense,Food,2025-11-09,Dinner with roommates,False
+213,121,expense,Food,2025-11-09,Chai and Maggi,False
+214,139,expense,Food,2025-11-10,Dinner with roommates,False
+215,264,expense,Travel,2025-11-10,Auto rickshaw fare,False
+216,310,expense,Food,2025-11-11,Hostel mess fee,False
+217,341,expense,Travel,2025-11-11,Auto rickshaw fare,False
+218,260,expense,Food,2025-11-11,Zomato order,False
+219,135,expense,Food,2025-11-12,Dinner with roommates,False
+220,209,expense,Food,2025-11-13,Groceries,False
+221,236,expense,Food,2025-11-13,Canteen lunch,False
+222,275,expense,Travel,2025-11-14,Metro recharge,False
+223,208,expense,Food,2025-11-15,Zomato order,False
+224,2100,expense,Shopping,2025-11-16,New t-shirt,False
+225,999,expense,Entertainment,2025-11-17,Cafe hanging,False
+226,290,expense,Entertainment,2025-11-18,Cafe hanging,False
+227,955,expense,Academics,2025-11-18,Semester textbook,False
+228,233,expense,Entertainment,2025-11-19,Concert ticket,False
+229,268,expense,Food,2025-11-21,Chai and Maggi,False
+230,217,expense,Travel,2025-11-23,Uber ride,False
+231,15031,income,Allowance,2025-11-23,Monthly pocket money from parents,False
+232,3505,income,Stipend,2025-12-08,Freelance web design payment,False
+233,4872,expense,Rent/Hostel,2025-11-25,Hostel room rent,False
+234,1163,expense,Shopping,2025-11-25,Phone case,False
+235,1042,expense,Entertainment,2025-11-26,Concert ticket,False
+236,632,expense,Shopping,2025-11-27,Deodorant,False
+237,4810,expense,Rent/Hostel,2025-11-28,General expense,False
+238,1221,expense,Shopping,2025-11-28,Phone case,False
+239,385,expense,Food,2025-11-29,Dinner with roommates,False
+240,340,expense,Travel,2025-11-29,Uber ride,False
+241,96,expense,Travel,2025-11-30,Bus ticket,False
+242,2851,expense,Shopping,2025-12-02,Phone case,False
+243,177,expense,Food,2025-12-03,Groceries,False
+244,249,expense,Food,2025-12-03,Hostel mess fee,False
+245,204,expense,Food,2025-12-03,Chai and Maggi,False
+246,160,expense,Food,2025-12-05,Groceries,False
+247,458,expense,Food,2025-12-06,Zomato order,False
+248,1957,expense,Shopping,2025-12-07,UNUSUAL: Earphones (Big spend),True
+249,245,expense,Food,2025-12-08,Canteen lunch,False
+250,217,expense,Travel,2025-12-08,Auto rickshaw fare,False
+251,243,expense,Food,2025-12-09,Chai and Maggi,False
+252,312,expense,Food,2025-12-09,Zomato order,False
+253,448,expense,Food,2025-12-09,Dinner with roommates,False
+254,404,expense,Entertainment,2025-12-10,Cafe hanging,False
+255,763,expense,Academics,2025-12-11,Online course fee,False
+256,1183,expense,Entertainment,2025-12-11,Netflix subscription,False
+257,1197,expense,Shopping,2025-12-12,Earphones,False
+258,337,expense,Entertainment,2025-12-13,Concert ticket,False
+259,116,expense,Travel,2025-12-13,Bus ticket,False
+260,767,expense,Academics,2025-12-15,Exam registration,False
+261,846,expense,Academics,2025-12-15,Online course fee,False
+262,168,expense,Food,2025-12-15,Canteen lunch,False
+263,204,expense,Food,2025-12-17,Canteen lunch,False
+264,369,expense,Entertainment,2025-12-18,Gaming zone,False
+265,162,expense,Travel,2025-12-19,Train ticket to hometown,False
+266,343,expense,Travel,2025-12-21,Metro recharge,False
+267,111,expense,Travel,2025-12-22,Metro recharge,False
+268,498,expense,Food,2025-12-22,Groceries,False
+269,244,expense,Food,2025-12-23,Groceries,False
+270,12022,income,Allowance,2025-12-23,Monthly pocket money from parents,False
+271,3479,income,Stipend,2026-01-07,Freelance web design payment,False
+272,4646,expense,Rent/Hostel,2025-12-25,Hostel room rent,False
+273,6443,expense,Rent/Hostel,2025-12-24,General expense,False
+274,211,expense,Food,2025-12-24,Zomato order,False
+275,922,expense,Academics,2025-12-25,Exam registration,False
+276,183,expense,Travel,2025-12-26,Auto rickshaw fare,False
+277,411,expense,Entertainment,2025-12-27,Concert ticket,False
+278,2072,expense,Food,2025-12-28,UNUSUAL: Dinner with roommates (Big spend),True
+279,562,expense,Entertainment,2025-12-28,Netflix subscription,False
+280,229,expense,Travel,2025-12-30,Uber ride,False
+281,129,expense,Food,2025-12-31,Groceries,False
+282,181,expense,Food,2025-12-31,Zomato order,False
+283,536,expense,Academics,2025-12-31,Online course fee,False
+284,427,expense,Entertainment,2026-01-01,Gaming zone,False
+285,543,expense,Food,2026-01-02,Chai and Maggi,False
+286,1160,expense,Food,2026-01-04,UNUSUAL: Hostel mess fee (Big spend),True
+287,407,expense,Food,2026-01-04,Dinner with roommates,False
+288,852,expense,Entertainment,2026-01-05,Concert ticket,False
+289,157,expense,Food,2026-01-06,Groceries,False
+290,367,expense,Food,2026-01-06,Chai and Maggi,False
+291,4000,expense,Shopping,2026-01-07,New t-shirt,False
+292,766,expense,Academics,2026-01-08,Semester textbook,False
+293,3087,expense,Rent/Hostel,2026-01-09,General expense,False
+294,237,expense,Food,2026-01-09,Dinner with roommates,False
+295,189,expense,Food,2026-01-12,Hostel mess fee,False
+296,189,expense,Food,2026-01-12,Zomato order,False
+297,315,expense,Food,2026-01-14,Canteen lunch,False
+298,593,expense,Entertainment,2026-01-16,Netflix subscription,False
+299,216,expense,Food,2026-01-17,Groceries,False
+300,1011,expense,Entertainment,2026-01-18,Netflix subscription,False
+301,285,expense,Food,2026-01-20,Canteen lunch,False
+302,326,expense,Entertainment,2026-01-20,Netflix subscription,False
+303,247,expense,Food,2026-01-20,Zomato order,False
+304,238,expense,Food,2026-01-21,Dinner with roommates,False
+305,929,expense,Academics,2026-01-21,Exam registration,False
+306,12046,income,Allowance,2026-01-22,Monthly pocket money from parents,False
+307,4550,expense,Rent/Hostel,2026-01-24,Hostel room rent,False
+308,1899,expense,Shopping,2026-01-24,Sneakers,False
+309,1324,expense,Academics,2026-01-24,Exam registration,False
+310,309,expense,Entertainment,2026-01-25,Concert ticket,False
+311,1084,expense,Entertainment,2026-01-25,Weekend party,False
+312,181,expense,Travel,2026-01-26,Train ticket to hometown,False
+313,563,expense,Food,2026-01-27,Dinner with roommates,False
+314,381,expense,Entertainment,2026-01-28,Netflix subscription,False
+315,663,expense,Entertainment,2026-01-29,Weekend party,False
+316,684,expense,Entertainment,2026-01-29,Concert ticket,False
+317,257,expense,Food,2026-01-29,Dinner with roommates,False
+318,226,expense,Travel,2026-01-30,Metro recharge,False
+319,356,expense,Entertainment,2026-02-02,Weekend party,False
+320,643,expense,Entertainment,2026-02-03,Gaming zone,False
+321,204,expense,Food,2026-02-05,Groceries,False
+322,511,expense,Food,2026-02-06,Canteen lunch,False
+323,167,expense,Food,2026-02-06,Hostel mess fee,False
+324,221,expense,Food,2026-02-06,Hostel mess fee,False
+325,312,expense,Food,2026-02-07,Canteen lunch,False
+326,89,expense,Travel,2026-02-08,Uber ride,False
+327,120,expense,Food,2026-02-09,Canteen lunch,False
+328,1235,expense,Shopping,2026-02-11,Earphones,False
+329,140,expense,Food,2026-02-12,Hostel mess fee,False
+330,1071,expense,Shopping,2026-02-12,Sneakers,False
+331,136,expense,Food,2026-02-13,Dinner with roommates,False
+332,146,expense,Travel,2026-02-13,Train ticket to hometown,False
+333,1359,expense,Entertainment,2026-02-14,Weekend party,False
+334,1109,expense,Shopping,2026-02-15,New t-shirt,False
+335,136,expense,Travel,2026-02-16,Auto rickshaw fare,False
+336,112,expense,Travel,2026-02-17,Train ticket to hometown,False
+337,243,expense,Food,2026-02-17,Hostel mess fee,False
+338,220,expense,Food,2026-02-18,Dinner with roommates,False
+339,102,expense,Travel,2026-02-19,Train ticket to hometown,False
+340,265,expense,Food,2026-02-20,Chai and Maggi,False
+341,8812,expense,Rent/Hostel,2026-02-21,General expense,False
+342,12502,income,Allowance,2026-02-21,Monthly pocket money from parents,False
+343,3628,income,Stipend,2026-03-08,Freelance web design payment,False
+344,4932,expense,Rent/Hostel,2026-02-23,Hostel room rent,False
+345,446,expense,Entertainment,2026-02-22,Netflix subscription,False
+346,683,expense,Academics,2026-02-22,Photocopying notes,False
+347,819,expense,Entertainment,2026-02-24,Gaming zone,False
+348,1238,expense,Shopping,2026-02-24,Sneakers,False
+349,4699,expense,Rent/Hostel,2026-02-26,General expense,False
+350,287,expense,Food,2026-02-27,Chai and Maggi,False
+351,85,expense,Travel,2026-02-27,Metro recharge,False
+352,122,expense,Food,2026-02-27,Hostel mess fee,False
+353,311,expense,Food,2026-02-28,Canteen lunch,False
+354,3000,expense,Rent/Hostel,2026-02-28,General expense,False
+355,180,expense,Travel,2026-03-01,Uber ride,False
+356,807,expense,Academics,2026-03-02,Notebooks and pens,False
+357,179,expense,Food,2026-03-03,Dinner with roommates,False
+358,1636,expense,Shopping,2026-03-04,Earphones,False
+359,515,expense,Shopping,2026-03-04,Sneakers,False
+360,134,expense,Food,2026-03-05,Canteen lunch,False
+361,1281,expense,Entertainment,2026-03-05,Weekend party,False
+362,258,expense,Travel,2026-03-06,Bus ticket,False
+363,209,expense,Travel,2026-03-07,Metro recharge,False
+364,133,expense,Travel,2026-03-08,Train ticket to hometown,False
+365,297,expense,Food,2026-03-09,Zomato order,False
+366,2412,expense,Academics,2026-03-10,UNUSUAL: Photocopying notes (Big spend),True
+367,143,expense,Food,2026-03-10,Canteen lunch,False
+368,860,expense,Academics,2026-03-11,Photocopying notes,False
+369,251,expense,Travel,2026-03-11,Uber ride,False
+370,306,expense,Entertainment,2026-03-11,Weekend party,False
+371,150,expense,Food,2026-03-12,Groceries,False
+372,3000,expense,Rent/Hostel,2026-03-14,General expense,False
+373,14712,expense,Shopping,2026-03-14,UNUSUAL: Phone case (Big spend),True
+374,412,expense,Food,2026-03-15,Dinner with roommates,False
+375,781,expense,Entertainment,2026-03-15,Movie ticket,False
+376,198,expense,Food,2026-03-18,Canteen lunch,False
+377,1582,expense,Shopping,2026-03-18,Phone case,False
+378,140,expense,Food,2026-03-18,Zomato order,False
+379,216,expense,Travel,2026-03-20,Auto rickshaw fare,False
+380,3413,expense,Entertainment,2026-03-22,UNUSUAL: Netflix subscription (Big spend),True
+381,1241,expense,Shopping,2026-03-22,Deodorant,False
+382,1049,expense,Shopping,2026-03-22,Deodorant,False
+383,209,expense,Travel,2026-03-23,Uber ride,False
+384,70,expense,Food,2026-03-23,Canteen lunch,False
+385,336,expense,Food,2026-03-23,Chai and Maggi,False
+386,16069,income,Allowance,2026-03-23,Monthly pocket money from parents,False
+387,3648,income,Stipend,2026-04-07,Freelance web design payment,False
+388,4543,expense,Rent/Hostel,2026-03-25,Hostel room rent,False
+389,452,expense,Entertainment,2026-03-25,Weekend party,False
+390,466,expense,Food,2026-03-25,Groceries,False
+391,180,expense,Food,2026-03-26,Groceries,False
+392,319,expense,Food,2026-03-27,Groceries,False
+393,324,expense,Travel,2026-03-27,Auto rickshaw fare,False
+394,929,expense,Entertainment,2026-03-27,Netflix subscription,False
+395,380,expense,Food,2026-03-28,Chai and Maggi,False
+396,1945,expense,Academics,2026-03-28,Exam registration,False
+397,625,expense,Entertainment,2026-03-28,Concert ticket,False
+398,314,expense,Food,2026-03-29,Dinner with roommates,False
+399,120,expense,Food,2026-03-29,Groceries,False
+400,171,expense,Food,2026-03-30,Dinner with roommates,False
+401,1402,expense,Academics,2026-03-30,Photocopying notes,False
+402,1150,expense,Entertainment,2026-03-31,Movie ticket,False
+403,187,expense,Food,2026-03-31,Canteen lunch,False
+404,688,expense,Entertainment,2026-04-01,Weekend party,False
+405,440,expense,Shopping,2026-04-01,Deodorant,False
+406,286,expense,Food,2026-04-02,Chai and Maggi,False
+407,1554,expense,Shopping,2026-04-04,Phone case,False
+408,200,expense,Food,2026-04-04,Zomato order,False
+409,773,expense,Academics,2026-04-04,Notebooks and pens,False
+410,241,expense,Entertainment,2026-04-05,Netflix subscription,False
+411,114,expense,Food,2026-04-06,Zomato order,False
+412,624,expense,Entertainment,2026-04-07,Cafe hanging,False
+413,703,expense,Entertainment,2026-04-10,Movie ticket,False
+414,357,expense,Travel,2026-04-11,Bus ticket,False
+415,4912,expense,Entertainment,2026-04-12,UNUSUAL: Gaming zone (Big spend),True
+416,810,expense,Entertainment,2026-04-12,Netflix subscription,False
+417,249,expense,Food,2026-04-12,Hostel mess fee,False
+418,177,expense,Food,2026-04-13,Zomato order,False
+419,752,expense,Entertainment,2026-04-14,Cafe hanging,False
+420,1098,expense,Academics,2026-04-14,Online course fee,False
+421,2631,expense,Shopping,2026-04-16,Sneakers,False
+422,276,expense,Food,2026-04-18,Hostel mess fee,False
+423,217,expense,Travel,2026-04-18,Uber ride,False
+424,983,expense,Academics,2026-04-20,Exam registration,False
+425,1030,expense,Shopping,2026-04-20,Sneakers,False
+426,3301,expense,Rent/Hostel,2026-04-20,General expense,False
+427,4706,expense,Rent/Hostel,2026-04-21,General expense,False
+428,526,expense,Entertainment,2026-04-21,Cafe hanging,False
+429,180,expense,Travel,2026-04-22,Bus ticket,False
+430,12781,income,Allowance,2026-04-22,Monthly pocket money from parents,False
+431,4616,expense,Rent/Hostel,2026-04-24,Hostel room rent,False
+432,1221,expense,Shopping,2026-04-23,Phone case,False
+433,337,expense,Food,2026-04-23,Groceries,False
+434,307,expense,Food,2026-04-23,Zomato order,False
+435,1220,expense,Food,2026-04-24,UNUSUAL: Chai and Maggi (Big spend),True
+436,308,expense,Food,2026-04-26,Chai and Maggi,False
+437,1326,expense,Shopping,2026-04-26,Phone case,False
+438,157,expense,Travel,2026-04-26,Uber ride,False
+439,352,expense,Shopping,2026-04-28,Earphones,False
+440,657,expense,Shopping,2026-04-28,Phone case,False
+441,434,expense,Food,2026-04-30,Dinner with roommates,False
+442,651,expense,Entertainment,2026-05-02,Weekend party,False
+443,321,expense,Food,2026-05-02,Zomato order,False
+444,237,expense,Travel,2026-05-02,Auto rickshaw fare,False
+445,359,expense,Entertainment,2026-05-03,Movie ticket,False
+446,2870,expense,Shopping,2026-05-04,New t-shirt,False
+447,774,expense,Academics,2026-05-05,Notebooks and pens,False
+448,5388,expense,Entertainment,2026-05-06,UNUSUAL: Netflix subscription (Big spend),True
+449,191,expense,Food,2026-05-08,Chai and Maggi,False
+450,170,expense,Food,2026-05-08,Dinner with roommates,False
+451,257,expense,Food,2026-05-08,Chai and Maggi,False
+452,220,expense,Travel,2026-05-09,Metro recharge,False
+453,139,expense,Food,2026-05-09,Groceries,False
+454,363,expense,Entertainment,2026-05-09,Movie ticket,False
+455,296,expense,Food,2026-05-10,Chai and Maggi,False
+456,495,expense,Academics,2026-05-10,Notebooks and pens,False
+457,456,expense,Entertainment,2026-05-12,Netflix subscription,False
+458,457,expense,Food,2026-05-13,Hostel mess fee,False
+459,604,expense,Entertainment,2026-05-14,Netflix subscription,False
+460,600,expense,Shopping,2026-05-15,Sneakers,False
+461,999,expense,Shopping,2026-05-16,Earphones,False
+462,93,expense,Travel,2026-05-16,Train ticket to hometown,False
+463,621,expense,Shopping,2026-05-18,Earphones,False
+464,112,expense,Food,2026-05-18,Dinner with roommates,False
+465,362,expense,Food,2026-05-18,Chai and Maggi,False
+466,206,expense,Food,2026-05-19,Zomato order,False
+467,646,expense,Food,2026-05-19,Chai and Maggi,False
+468,176,expense,Food,2026-05-20,Canteen lunch,False
+469,259,expense,Food,2026-05-21,Groceries,False
+470,195,expense,Food,2026-05-22,Dinner with roommates,False
