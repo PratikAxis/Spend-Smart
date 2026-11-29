@@ -19,6 +19,12 @@ dist/
 *.db
 *.sqlite3
 
+# Logs, lint dumps, and archives
+*.log
+*.zip
+lint_output.txt
+.DS_Store
+
 # Python cache & build files
 __pycache__/
 *.pyc

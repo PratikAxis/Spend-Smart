@@ -1,5 +1,7 @@
 import os
-from datetime import datetime, timedelta
+import secrets
+import logging
+from datetime import datetime, timedelta, timezone
 from typing import Optional
 from fastapi import Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordBearer
@@ -14,7 +16,17 @@ from ..models import User
 # Load environment variables
 load_dotenv()
 
-SECRET_KEY = os.getenv("SECRET_KEY", "collegestudentspendsmartsecuretokenkey123!@#")
+logger = logging.getLogger(__name__)
+
+_env_secret = os.getenv("SECRET_KEY", "").strip()
+if _env_secret:
+    SECRET_KEY = _env_secret
+elif os.getenv("RENDER"):
+    logger.warning("SECRET_KEY is not set; generating an ephemeral key for this process.")
+    SECRET_KEY = secrets.token_urlsafe(32)
+else:
+    SECRET_KEY = "dev-local-only-secret-key-change-in-production"
+
 ALGORITHM = os.getenv("ALGORITHM", "HS256")
 ACCESS_TOKEN_EXPIRE_MINUTES = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", "1440")) # 24 hours
 
@@ -30,9 +42,9 @@ def get_password_hash(password: str) -> str:
 def create_access_token(data: dict, expires_delta: Optional[timedelta] = None) -> str:
     to_encode = data.copy()
     if expires_delta:
-        expire = datetime.utcnow() + expires_delta
+        expire = datetime.now(timezone.utc) + expires_delta
     else:
-        expire = datetime.utcnow() + timedelta(minutes=ACCESS_TOKEN_EXPIRE_MINUTES)
+        expire = datetime.now(timezone.utc) + timedelta(minutes=ACCESS_TOKEN_EXPIRE_MINUTES)
     to_encode.update({"exp": expire})
     encoded_jwt = jwt.encode(to_encode, SECRET_KEY, algorithm=ALGORITHM)
     return encoded_jwt

@@ -1,6 +1,18 @@
 import axios from 'axios';
 
-const API_BASE_URL = 'http://localhost:8000/api';
+const resolveApiBaseUrl = () => {
+  const envUrl = import.meta.env.VITE_API_URL?.trim();
+  if (envUrl) {
+    const normalized = envUrl.replace(/\/+$/, '');
+    const withProtocol = /^https?:\/\//i.test(normalized) || normalized.startsWith('/')
+      ? normalized
+      : `https://${normalized}`;
+    return withProtocol.endsWith('/api') ? withProtocol : `${withProtocol}/api`;
+  }
+  return import.meta.env.PROD ? '/api' : 'http://127.0.0.1:8000/api';
+};
+
+const API_BASE_URL = resolveApiBaseUrl();
 
 const api = axios.create({
   baseURL: API_BASE_URL,

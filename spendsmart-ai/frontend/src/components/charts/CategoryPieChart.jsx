@@ -1,4 +1,3 @@
-import React from 'react';
 import { 
   PieChart, 
   Pie, 
@@ -21,6 +20,22 @@ const COLORS = {
 };
 
 const DEFAULT_COLORS = ['#6c6fff', '#ff5f6d', '#4facfe', '#e9b949', '#2dd4a0', '#a855f7', '#6b7280'];
+
+const CustomTooltip = ({ active, payload, chartData }) => {
+  if (active && payload && payload.length) {
+    const total = chartData.reduce((sum, item) => sum + item.value, 0);
+    const val = payload[0].value;
+    const percent = ((val / total) * 100).toFixed(1);
+    return (
+      <div className="bg-cardbg border border-bordergrey p-3 rounded-xl shadow-xl">
+        <p className="text-xs text-textgrey font-medium mb-1">{payload[0].name}</p>
+        <p className="text-sm font-bold text-white">₹{val.toLocaleString('en-IN')}</p>
+        <p className="text-xs text-accent mt-0.5">{percent}% of total</p>
+      </div>
+    );
+  }
+  return null;
+};
 
 const CategoryPieChart = ({ data }) => {
   if (!data || data.length === 0) {
@@ -46,22 +61,6 @@ const CategoryPieChart = ({ data }) => {
       </div>
     );
   }
-
-  const CustomTooltip = ({ active, payload }) => {
-    if (active && payload && payload.length) {
-      const total = chartData.reduce((sum, item) => sum + item.value, 0);
-      const val = payload[0].value;
-      const percent = ((val / total) * 100).toFixed(1);
-      return (
-        <div className="bg-cardbg border border-bordergrey p-3 rounded-xl shadow-xl">
-          <p className="text-xs text-textgrey font-medium mb-1">{payload[0].name}</p>
-          <p className="text-sm font-bold text-white">₹{val.toLocaleString('en-IN')}</p>
-          <p className="text-xs text-accent mt-0.5">{percent}% of total</p>
-        </div>
-      );
-    }
-    return null;
-  };
 
   return (
     <div className="h-64 w-full flex items-center justify-center">
@@ -89,7 +88,7 @@ const CategoryPieChart = ({ data }) => {
               );
             })}
           </Pie>
-          <Tooltip content={<CustomTooltip />} />
+          <Tooltip content={<CustomTooltip chartData={chartData} />} />
           <Legend 
             verticalAlign="bottom" 
             height={36} 

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { useTransactions } from '../context/TransactionContext';
 import { 
@@ -11,27 +11,14 @@ import {
   UserCog 
 } from 'lucide-react';
 
-const Settings = () => {
-  const { user, updateProfile } = useAuth();
-  const { fetchSummary } = useTransactions();
-
-  const [name, setName] = useState('');
-  const [email, setEmail] = useState('');
-  const [budget, setBudget] = useState('');
-  const [savingsGoal, setSavingsGoal] = useState('');
+const SettingsForm = ({ user, updateProfile, fetchSummary }) => {
+  const [name, setName] = useState(user?.name || '');
+  const [budget, setBudget] = useState(user?.monthly_budget?.toString() || '');
+  const [savingsGoal, setSavingsGoal] = useState(user?.saving_goal?.toString() || '');
+  const email = user?.email || '';
   
   const [loading, setLoading] = useState(false);
   const [msg, setMsg] = useState({ type: '', text: '' });
-
-  // Hydrate fields on mount / user change
-  useEffect(() => {
-    if (user) {
-      setName(user.name);
-      setEmail(user.email);
-      setBudget(user.monthly_budget.toString());
-      setSavingsGoal(user.saving_goal.toString());
-    }
-  }, [user]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -52,8 +39,7 @@ const Settings = () => {
 
     setLoading(true);
     const result = await updateProfile({
-      name,
-      email,
+      name: name.trim(),
       monthly_budget: numBudget,
       saving_goal: numGoal
     });
@@ -119,10 +105,9 @@ const Settings = () => {
                 <input
                   type="email"
                   value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  placeholder="rahul@college.edu"
-                  className="w-full bg-darkbg border border-bordergrey focus:border-accent rounded-xl py-2.5 pl-11 pr-4 text-xs text-white placeholder-bordergrey focus:outline-none"
-                  required
+                  readOnly
+                  title="Login email cannot be changed"
+                  className="w-full bg-darkbg/60 border border-bordergrey/60 rounded-xl py-2.5 pl-11 pr-4 text-xs text-textgrey cursor-not-allowed focus:outline-none"
                 />
               </div>
             </div>
@@ -190,6 +175,20 @@ const Settings = () => {
       </div>
       
     </div>
+  );
+};
+
+const Settings = () => {
+  const { user, updateProfile } = useAuth();
+  const { fetchSummary } = useTransactions();
+
+  return (
+    <SettingsForm
+      key={user?.id || 'guest'}
+      user={user}
+      updateProfile={updateProfile}
+      fetchSummary={fetchSummary}
+    />
   );
 };
 

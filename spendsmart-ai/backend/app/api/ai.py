@@ -12,8 +12,7 @@ from ..auth.helpers import get_current_user, User
 
 router = APIRouter(prefix="/api/chat")
 
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyBM8CkeL8UUrYTUSjYDwZLOjcSCquglAnU")
-GEMINI_URL = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key={GEMINI_API_KEY}"
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 
 def build_student_context(user: User, db: Session) -> str:
     """
@@ -116,9 +115,16 @@ def chat_with_gemini(
     }
     
     headers = {"Content-Type": "application/json"}
-    
+    gemini_api_key = os.getenv("GEMINI_API_KEY", "").strip()
+
+    if not gemini_api_key:
+        fallback_reply = generate_fallback_reply(query.message, current_user, db)
+        return ChatResponse(reply=fallback_reply)
+
+    gemini_url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={gemini_api_key}"
+
     try:
-        response = requests.post(GEMINI_URL, json=payload, headers=headers, timeout=10)
+        response = requests.post(gemini_url, json=payload, headers=headers, timeout=10)
         
         if response.status_code != 200:
             print(f"Gemini API Error: {response.text}")

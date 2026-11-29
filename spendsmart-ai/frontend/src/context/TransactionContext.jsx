@@ -1,4 +1,4 @@
-import React, { createContext, useState, useContext, useCallback } from 'react';
+import { createContext, useState, useContext, useCallback } from 'react';
 import api from '../services/api';
 
 const TransactionContext = createContext(null);
@@ -144,4 +144,5 @@ export const TransactionProvider = ({ children }) => {
   );
 };
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const useTransactions = () => useContext(TransactionContext);

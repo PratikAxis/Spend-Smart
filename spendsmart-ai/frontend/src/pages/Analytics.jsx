@@ -1,25 +1,10 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { useTransactions } from '../context/TransactionContext';
+
 import { 
-  LineChart, 
-  Line, 
-  XAxis, 
-  YAxis, 
-  CartesianGrid, 
-  Tooltip, 
-  ResponsiveContainer,
-  BarChart,
-  Bar
-} from 'recharts';
-import { 
-  TrendingUp, 
   ShieldAlert, 
-  Calendar, 
-  Percent, 
   Sparkles,
-  Info,
-  CheckCircle2,
-  Loader2
+  CheckCircle2
 } from 'lucide-react';
 import ForecastChart from '../components/charts/ForecastChart';
 

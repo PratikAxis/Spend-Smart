@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { 
   LayoutDashboard, 
@@ -9,10 +9,8 @@ import {
   LogOut, 
   Menu, 
   X, 
-  User, 
-  TrendingDown, 
-  TrendingUp, 
-  Plus
+  Plus,
+  Gift
 } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 
@@ -27,6 +25,7 @@ const Layout = ({ children, onOpenQuickAdd }) => {
     { name: 'Transactions', icon: History, path: '/transactions' },
     { name: 'Analytics', icon: BarChart3, path: '/analytics' },
     { name: 'AI Advisor', icon: Bot, path: '/ai-advisor' },
+    { name: 'Rewards', icon: Gift, path: '/rewards' },
     { name: 'Settings & Goals', icon: Settings, path: '/settings' },
   ];
 

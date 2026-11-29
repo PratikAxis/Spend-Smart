@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import api from '../services/api';
 import { 
   Bot, 
@@ -6,7 +6,6 @@ import {
   Sparkles, 
   User, 
   Loader2, 
-  ArrowRight,
   TrendingDown,
   DollarSign,
   Coffee,

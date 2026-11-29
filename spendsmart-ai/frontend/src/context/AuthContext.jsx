@@ -1,4 +1,4 @@
-import React, { createContext, useState, useEffect, useContext } from 'react';
+import { createContext, useState, useEffect, useContext } from 'react';
 import api from '../services/api';
 
 const AuthContext = createContext(null);
@@ -27,8 +27,9 @@ export const AuthProvider = ({ children }) => {
 
   const login = async (email, password) => {
     try {
+      const normalizedEmail = email.trim().toLowerCase();
       const params = new URLSearchParams();
-      params.append('username', email);
+      params.append('username', normalizedEmail);
       params.append('password', password);
 
       const response = await api.post('/login', params, {
@@ -39,6 +40,7 @@ export const AuthProvider = ({ children }) => {
 
       const { access_token } = response.data;
       localStorage.setItem('spendsmart_token', access_token);
+      localStorage.removeItem('spendsmart_is_guest');
       
       // Get user profile
       const userResponse = await api.get('/users/me');
@@ -53,9 +55,10 @@ export const AuthProvider = ({ children }) => {
 
   const register = async (name, email, password) => {
     try {
-      await api.post('/register', { name, email, password });
+      const normalizedEmail = email.trim().toLowerCase();
+      await api.post('/register', { name: name.trim(), email: normalizedEmail, password });
       // Log in automatically after registration
-      return await login(email, password);
+      return await login(normalizedEmail, password);
     } catch (error) {
       console.error('Registration failed:', error);
       const message = error.response?.data?.detail || 'Failed to register account';
@@ -113,4 +116,5 @@ export const AuthProvider = ({ children }) => {
   );
 };
 
+// eslint-disable-next-line react-refresh/only-export-components
 export const useAuth = () => useContext(AuthContext);

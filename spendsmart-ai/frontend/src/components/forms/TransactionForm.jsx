@@ -1,10 +1,10 @@
-import React, { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { PlusCircle, Loader2 } from 'lucide-react';
 
 const EXPENSE_CATEGORIES = ['Food', 'Rent/Hostel', 'Entertainment', 'Travel', 'Shopping', 'Academics', 'Miscellaneous'];
 const INCOME_CATEGORIES = ['Allowance', 'Stipend', 'Miscellaneous'];
 
-const TransactionForm = ({ onSubmit, onClose, initialData = null }) => {
+const TransactionForm = ({ onSubmit, onClose }) => {
   const [amount, setAmount] = useState('');
   const [type, setType] = useState('expense');
   const [category, setCategory] = useState('Food');
@@ -13,13 +13,6 @@ const TransactionForm = ({ onSubmit, onClose, initialData = null }) => {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
 
-  useEffect(() => {
-    if (type === 'expense') {
-      setCategory('Food');
-    } else {
-      setCategory('Allowance');
-    }
-  }, [type]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -65,7 +58,7 @@ const TransactionForm = ({ onSubmit, onClose, initialData = null }) => {
         <div className="grid grid-cols-2 gap-2 bg-darkbg p-1 rounded-xl border border-bordergrey/80">
           <button
             type="button"
-            onClick={() => setType('expense')}
+            onClick={() => { setType('expense'); setCategory('Food'); }}
             className={`py-2 text-sm font-bold rounded-lg transition-all ${
               type === 'expense'
                 ? 'bg-dangerRed text-white shadow-md'
@@ -76,7 +69,7 @@ const TransactionForm = ({ onSubmit, onClose, initialData = null }) => {
           </button>
           <button
             type="button"
-            onClick={() => setType('income')}
+            onClick={() => { setType('income'); setCategory('Allowance'); }}
             className={`py-2 text-sm font-bold rounded-lg transition-all ${
               type === 'income'
                 ? 'bg-successGreen text-darkbg shadow-md'

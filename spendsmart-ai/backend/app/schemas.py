@@ -19,6 +19,8 @@ class UserOut(UserBase):
     id: int
     monthly_budget: float
     saving_goal: float
+    reward_points: int
+    user_tier: str
 
     class Config:
         from_attributes = True
@@ -94,3 +96,54 @@ class ChatQuery(BaseModel):
 
 class ChatResponse(BaseModel):
     reply: str
+
+# --- Rewards Ecosystem Schemas ---
+class PartnerOut(BaseModel):
+    id: int
+    name: str
+    logo: str
+    offer_desc: str
+    reward_rate: str
+    category: str
+    location: Optional[str] = None
+    student_special: Optional[str] = None
+
+    class Config:
+        from_attributes = True
+
+class RewardTransactionOut(BaseModel):
+    id: int
+    partner_name: Optional[str] = None
+    points: int
+    amount: Optional[float] = None
+    transaction_type: str
+    description: str
+    timestamp: date
+
+    class Config:
+        from_attributes = True
+
+class CouponOut(BaseModel):
+    id: int
+    partner_name: str
+    code: str
+    offer_value: str
+    points_cost: int
+    is_redeemed: bool
+    created_at: date
+
+    class Config:
+        from_attributes = True
+
+class ClaimPointsRequest(BaseModel):
+    partner_id: int
+    amount: float
+    verification_method: str # "bill", "qr", "manual", "spin"
+
+class RedeemRequest(BaseModel):
+    offer_id: int # 100, 250, 500, 1000
+
+class BillUploadRequest(BaseModel):
+    partner_id: int
+    amount: float
+    bill_image_base64: Optional[str] = None

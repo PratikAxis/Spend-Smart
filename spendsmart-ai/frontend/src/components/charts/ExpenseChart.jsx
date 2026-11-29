@@ -1,4 +1,3 @@
-import React from 'react';
 import { 
   BarChart, 
   Bar, 
@@ -10,6 +9,19 @@ import {
   Cell
 } from 'recharts';
 
+// Format tooltip currency values
+const CustomTooltip = ({ active, payload }) => {
+  if (active && payload && payload.length) {
+    return (
+      <div className="bg-cardbg border border-bordergrey p-3 rounded-xl shadow-xl">
+        <p className="text-xs text-textgrey font-medium mb-1">{payload[0].payload.label}</p>
+        <p className="text-sm font-bold text-accent">₹{payload[0].value.toLocaleString('en-IN')}</p>
+      </div>
+    );
+  }
+  return null;
+};
+
 const ExpenseChart = ({ data }) => {
   if (!data || data.length === 0) {
     return (
@@ -18,19 +30,6 @@ const ExpenseChart = ({ data }) => {
       </div>
     );
   }
-
-  // Format tooltip currency values
-  const CustomTooltip = ({ active, payload }) => {
-    if (active && payload && payload.length) {
-      return (
-        <div className="bg-cardbg border border-bordergrey p-3 rounded-xl shadow-xl">
-          <p className="text-xs text-textgrey font-medium mb-1">{payload[0].payload.label}</p>
-          <p className="text-sm font-bold text-accent">₹{payload[0].value.toLocaleString('en-IN')}</p>
-        </div>
-      );
-    }
-    return null;
-  };
 
   return (
     <div className="h-64 w-full">

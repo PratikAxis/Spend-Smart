@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { TransactionProvider, useTransactions } from './context/TransactionContext';
@@ -9,6 +9,7 @@ import Transactions from './pages/Transactions';
 import Analytics from './pages/Analytics';
 import AIAdvisor from './pages/AIAdvisor';
 import Settings from './pages/Settings';
+import Rewards from './pages/Rewards';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import { X, Sparkles, AlertCircle } from 'lucide-react';
@@ -66,6 +67,7 @@ const AppContent = () => {
             <Route path="/transactions" element={<ProtectedRoute><Transactions /></ProtectedRoute>} />
             <Route path="/analytics" element={<ProtectedRoute><Analytics /></ProtectedRoute>} />
             <Route path="/ai-advisor" element={<ProtectedRoute><AIAdvisor /></ProtectedRoute>} />
+            <Route path="/rewards" element={<ProtectedRoute><Rewards /></ProtectedRoute>} />
             <Route path="/settings" element={<ProtectedRoute><Settings /></ProtectedRoute>} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

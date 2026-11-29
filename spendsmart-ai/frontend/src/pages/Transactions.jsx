@@ -1,16 +1,14 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useTransactions } from '../context/TransactionContext';
 import api from '../services/api';
 import { 
   Search, 
-  Filter, 
   Trash2, 
   FileSpreadsheet, 
   FileText, 
   Upload, 
   X,
   AlertTriangle,
-  Plus,
   ArrowDownCircle,
   ArrowUpCircle,
   Info,
@@ -54,6 +52,7 @@ const Transactions = () => {
 
   useEffect(() => {
     fetchTransactions(getActiveFilters());
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [type, category, startDate, endDate, fetchTransactions]);
 
   const handleSearchSubmit = (e) => {

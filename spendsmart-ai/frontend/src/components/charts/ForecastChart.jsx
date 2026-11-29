@@ -1,9 +1,6 @@
-import React from 'react';
 import {
   ComposedChart,
-  Line,
   Area,
-  Bar,
   XAxis,
   YAxis,
   CartesianGrid,
@@ -12,6 +9,33 @@ import {
   ResponsiveContainer,
   ReferenceLine
 } from 'recharts';
+
+const CustomTooltip = ({ active, payload }) => {
+  if (active && payload && payload.length) {
+    const p = payload[0].payload;
+    const isProj = p.type === 'forecast';
+    return (
+      <div className="bg-cardbg border border-bordergrey p-4 rounded-xl shadow-xl space-y-1">
+        <p className="text-xs font-semibold text-textgrey uppercase tracking-wide">
+          {isProj ? 'ML Spending Forecast' : `Actuals: ${p.label}`}
+        </p>
+        <div className="border-t border-bordergrey/40 my-1 pt-1 space-y-0.5">
+          {!isProj && p.income > 0 && (
+            <p className="text-xs text-successGreen flex justify-between gap-4">
+              <span>Allowance/Income:</span> 
+              <span className="font-bold">₹{p.income.toLocaleString('en-IN')}</span>
+            </p>
+          )}
+          <p className={`text-xs flex justify-between gap-4 ${isProj ? 'text-accent font-semibold' : 'text-dangerRed'}`}>
+            <span>{isProj ? 'Forecasted Spend:' : 'Expenses:'}</span> 
+            <span className="font-bold">₹{p.expense.toLocaleString('en-IN')}</span>
+          </p>
+        </div>
+      </div>
+    );
+  }
+  return null;
+};
 
 const ForecastChart = ({ monthlyComparison, forecastValue }) => {
   if (!monthlyComparison || monthlyComparison.length === 0) {
@@ -41,7 +65,7 @@ const ForecastChart = ({ monthlyComparison, forecastValue }) => {
       const nextDate = new Date(year, month, 1); // Date handles overflow correctly (month 12 -> month 1 next year)
       const nextMonthStr = nextDate.toLocaleString('default', { month: 'short', year: '2-digit' });
       nextMonthLabel = `${nextMonthStr} (Proj)`;
-    } catch (e) {
+    } catch {
       nextMonthLabel = 'Next Month (Proj)';
     }
   }
@@ -55,7 +79,7 @@ const ForecastChart = ({ monthlyComparison, forecastValue }) => {
         ...item,
         label: date.toLocaleString('default', { month: 'short' })
       };
-    } catch (e) {
+    } catch {
       return { ...item, label: item.name };
     }
   });
@@ -69,33 +93,6 @@ const ForecastChart = ({ monthlyComparison, forecastValue }) => {
       type: 'forecast'
     });
   }
-
-  const CustomTooltip = ({ active, payload }) => {
-    if (active && payload && payload.length) {
-      const p = payload[0].payload;
-      const isProj = p.type === 'forecast';
-      return (
-        <div className="bg-cardbg border border-bordergrey p-4 rounded-xl shadow-xl space-y-1">
-          <p className="text-xs font-semibold text-textgrey uppercase tracking-wide">
-            {isProj ? 'ML Spending Forecast' : `Actuals: ${p.label}`}
-          </p>
-          <div className="border-t border-bordergrey/40 my-1 pt-1 space-y-0.5">
-            {!isProj && p.income > 0 && (
-              <p className="text-xs text-successGreen flex justify-between gap-4">
-                <span>Allowance/Income:</span> 
-                <span className="font-bold">₹{p.income.toLocaleString('en-IN')}</span>
-              </p>
-            )}
-            <p className={`text-xs flex justify-between gap-4 ${isProj ? 'text-accent font-semibold' : 'text-dangerRed'}`}>
-              <span>{isProj ? 'Forecasted Spend:' : 'Expenses:'}</span> 
-              <span className="font-bold">₹{p.expense.toLocaleString('en-IN')}</span>
-            </p>
-          </div>
-        </div>
-      );
-    }
-    return null;
-  };
 
   return (
     <div className="h-72 w-full">

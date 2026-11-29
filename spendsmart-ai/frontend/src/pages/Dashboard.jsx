@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import { useEffect } from 'react';
 import { useTransactions } from '../context/TransactionContext';
 import { useAuth } from '../context/AuthContext';
 import { 
@@ -9,7 +9,6 @@ import {
   AlertTriangle, 
   Lightbulb, 
   ArrowRight,
-  TrendingUp as TrendUpIcon,
   Sparkles,
   ArrowUpRight,
   ShieldAlert
@@ -61,7 +60,6 @@ const Dashboard = () => {
     total_income, 
     total_expense, 
     monthly_budget, 
-    saving_goal, 
     savings_streak, 
     financial_health, 
     recent_transactions,
