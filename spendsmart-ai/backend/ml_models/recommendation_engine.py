@@ -6,7 +6,9 @@ def calculate_financial_health_score(income: float, expenses: float, budget: flo
     Returns score, status string, and color code.
     """
     if income <= 0:
-        return {"score": 0, "status": "No Income Data", "color": "#ff5f6d"}
+        status = "No Data" if expenses == 0 else "No Income Data"
+        color = "#8a94a6" if expenses == 0 else "#ff5f6d"
+        return {"score": 0, "status": status, "color": color, "savings_rate": 0.0}
         
     savings = income - expenses
     savings_rate = (savings / income) * 100

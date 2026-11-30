@@ -21,17 +21,7 @@ def predict_category_spend(category: str, historical_category_totals: list) -> f
     historical_category_totals is a list of spending totals for this category over past months.
     """
     if len(historical_category_totals) == 0:
-        # Default starting values for Indian students
-        defaults = {
-            "Food": 3500,
-            "Rent/Hostel": 4500,
-            "Academics": 800,
-            "Entertainment": 1500,
-            "Travel": 600,
-            "Shopping": 1500,
-            "Miscellaneous": 500
-        }
-        return float(defaults.get(category, 500))
+        return 0.0
         
     if len(historical_category_totals) < 3:
         return float(np.mean(historical_category_totals))

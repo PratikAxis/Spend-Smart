@@ -85,11 +85,9 @@ def get_dashboard_summary(
         else:
             break # Streak broken
             
-    # Call ML recommendation engine for health score and tips
-    # Treat current month pocket money as the income reference, fall back to allowance default if 0
-    income_ref = current_month_income if current_month_income > 0 else 12000.0
+    # Call ML recommendation engine for health score and tips using actual current month income
     health_score_data = calculate_financial_health_score(
-        income=income_ref,
+        income=current_month_income,
         expenses=current_month_expense,
         budget=current_user.monthly_budget,
         num_anomalies=current_month_anomalies
@@ -186,23 +184,19 @@ def get_spending_trends(
     current_month_str = today.strftime("%Y-%m")
     
     # 1. Weekly trends (Last 4 weeks expenses)
-    weekly_totals = defaultdict(float)
+    weekly_totals = {f"Week {i}": 0.0 for i in range(1, 5)}
     for i in range(4):
         start = today - datetime.timedelta(days=7 * (i + 1))
         end = today - datetime.timedelta(days=7 * i)
         week_label = f"Week {4 - i}"
         for t in txns:
-            if t.type == "expense" and start <= t.date <= end:
+            if t.type == "expense" and start < t.date <= end:
                 weekly_totals[week_label] += t.amount
-                
+
     weekly_chart = [
-        {"label": week, "amount": weekly_totals[week]} 
-        for week in sorted(list(weekly_totals.keys()))
+        {"label": f"Week {i}", "amount": weekly_totals[f"Week {i}"]}
+        for i in range(1, 5)
     ]
-    
-    # If weekly_chart is empty, mock some basic indicators
-    if not weekly_chart:
-        weekly_chart = [{"label": "Week 1", "amount": 0}, {"label": "Week 2", "amount": 0}, {"label": "Week 3", "amount": 0}, {"label": "Week 4", "amount": 0}]
 
     # 2. Category Pie Chart data (Current month expenses)
     category_totals = defaultdict(float)

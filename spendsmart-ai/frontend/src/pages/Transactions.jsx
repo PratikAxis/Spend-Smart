@@ -265,8 +265,16 @@ const Transactions = () => {
         ) : transactions.length === 0 ? (
           <div className="p-20 text-center flex flex-col items-center justify-center text-textgrey">
             <AlertTriangle className="h-12 w-12 text-bordergrey mb-3" />
-            <h3 className="font-bold text-white text-md">No transactions matched filters</h3>
-            <p className="text-xs text-textgrey mt-1">Try resetting the search inputs or log a new transaction.</p>
+            <h3 className="font-bold text-white text-md">
+              {search || type || category || startDate || endDate
+                ? 'No transactions matched filters'
+                : 'No transactions recorded yet'}
+            </h3>
+            <p className="text-xs text-textgrey mt-1">
+              {search || type || category || startDate || endDate
+                ? 'Try resetting the search inputs or log a new transaction.'
+                : 'Use "Add Spend / Income" or CSV Import to start tracking your finances.'}
+            </p>
           </div>
         ) : (
           <div className="overflow-x-auto">

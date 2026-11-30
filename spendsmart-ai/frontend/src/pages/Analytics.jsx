@@ -131,7 +131,7 @@ const Analytics = () => {
                 <div className="w-full bg-darkbg h-2 rounded-full overflow-hidden">
                   <div 
                     className="h-full bg-gradient-to-r from-accent to-infoBlue rounded-full" 
-                    style={{ width: `${Math.min(100, (item.amount / forecast_total_spend) * 100)}%` }}
+                    style={{ width: `${forecast_total_spend > 0 ? Math.min(100, (item.amount / forecast_total_spend) * 100) : 0}%` }}
                   />
                 </div>
               </div>

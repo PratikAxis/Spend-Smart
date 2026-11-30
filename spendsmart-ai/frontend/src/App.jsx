@@ -120,13 +120,20 @@ const AppContent = () => {
   );
 };
 
+const AuthenticatedProviders = () => {
+  const { user } = useAuth();
+  return (
+    <TransactionProvider key={user?.id ?? 'anonymous'}>
+      <AppContent />
+    </TransactionProvider>
+  );
+};
+
 function App() {
   return (
     <Router>
       <AuthProvider>
-        <TransactionProvider>
-          <AppContent />
-        </TransactionProvider>
+        <AuthenticatedProviders />
       </AuthProvider>
     </Router>
   );
