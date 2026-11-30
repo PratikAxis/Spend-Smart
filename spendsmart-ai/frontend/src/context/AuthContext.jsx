@@ -3,6 +3,17 @@ import api from '../services/api';
 
 const AuthContext = createContext(null);
 
+const formatAuthError = (error, fallbackMessage) => {
+  if (!error.response) {
+    return 'Unable to reach the backend server. Please wait a moment if it is waking up, or verify VITE_API_URL.';
+  }
+  const { status, data } = error.response;
+  if (typeof data === 'string' || status === 404 || status === 405) {
+    return 'Backend API endpoint was not found. Please verify VITE_API_URL points to your backend service.';
+  }
+  return data?.detail || fallbackMessage;
+};
+
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -48,8 +59,7 @@ export const AuthProvider = ({ children }) => {
       return { success: true };
     } catch (error) {
       console.error('Login failed:', error);
-      const message = error.response?.data?.detail || 'Invalid email or password';
-      return { success: false, error: message };
+      return { success: false, error: formatAuthError(error, 'Invalid email or password') };
     }
   };
 
@@ -61,8 +71,7 @@ export const AuthProvider = ({ children }) => {
       return await login(normalizedEmail, password);
     } catch (error) {
       console.error('Registration failed:', error);
-      const message = error.response?.data?.detail || 'Failed to register account';
-      return { success: false, error: message };
+      return { success: false, error: formatAuthError(error, 'Failed to register account') };
     }
   };
 
@@ -92,7 +101,7 @@ export const AuthProvider = ({ children }) => {
       return result;
     } catch (error) {
       console.error('Failed to skip login:', error);
-      return { success: false, error: 'Failed to create guest session.' };
+      return { success: false, error: formatAuthError(error, 'Failed to create guest session.') };
     } finally {
       setLoading(false);
     }
